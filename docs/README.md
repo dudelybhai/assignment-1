@@ -37,12 +37,12 @@ To integrate this solution with SHIP-HAT:
 ```mermaid
 graph TD
     User((User)) -->|HTTPS| ALB[Application Load Balancer]
-    subgraph VPC [VPC (10.0.0.0/16)]
-        subgraph Public_Subnets [Public Subnets]
+    subgraph VPC ["VPC (10.0.0.0/16)"]
+        subgraph Public_Subnets ["Public Subnets"]
             ALB
             NAT[NAT Gateway]
         end
-        subgraph Private_Subnets [Private Subnets]
+        subgraph Private_Subnets ["Private Subnets"]
             ECS[ECS Fargate Service]
             ECS -->|Pull Image| ECR[ECR Repository]
             ECS -->|Logs| CW[CloudWatch Logs]
