@@ -1,0 +1,39 @@
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+> GET / HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.7.1
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Server: nginx/1.29.3
+< Date: Wed, 28 Jan 2026 05:27:14 GMT
+< Content-Type: text/html
+< Content-Length: 317
+< Last-Modified: Wed, 28 Jan 2026 03:22:51 GMT
+< Connection: keep-alive
+< ETag: "6979810b-13d"
+< Accept-Ranges: bytes
+< 
+{ [317 bytes data]
+100   317  100   317    0     0  67146      0 --:--:-- --:--:-- --:--:-- 79250
+* Connection #0 to host localhost left intact
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to GCC Assessment</title>
+<style>
+    body { width: 35em; margin: 0 auto; font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to GCC Assessment!</h1>
+<p>If you see this page, the ECS Fargate deployment is successful.</p>
+</body>
+</html>
