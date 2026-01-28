@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfr
+.tfvars
+
+# API Keys/Secrets
+*creds*
+*secret*
+*.env*
+
+# OS
+.DS_Store
